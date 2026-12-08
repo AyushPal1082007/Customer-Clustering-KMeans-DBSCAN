@@ -227,6 +227,6 @@ PCA and t-SNE provide useful visualizations for understanding the structure of h
 
 ---
 
-**Author:** Your Name
+**Author:** Ayush Pal
 
 **Tools:** Python | Pandas | NumPy | Scikit-learn | Matplotlib | Seaborn
